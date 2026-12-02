@@ -1,28 +1,18 @@
 
 # Introduction
 
-For an overview of the `AmaniGPT` project, please refer to the [README](README.md) page.
+For an overview of the `AmaniGPT` project, see the [README](README.md) page.
 
 This guide explains how to **train a simple language model from scratch on your PC** using the `OpenWebText` dataset.
 
-The [OpenWebText dataset](https://zenodo.org/records/3834942) is a collection of web pages extracted from URLs shared on
-Reddit. It is hosted on [Zenodo](https://zenodo.org/) and provides 40 GB of uncompressed text which is more than enough
-for our needs.
-
-> **FUN FACT:** "amani" is the Swahili word for "peace" :pray:
+The `OpenWebText` dataset provides [40 GB of uncompressed text](https://zenodo.org/records/3834942) from 8 million web
+pages that were shared on Reddit.
 
 # Prerequisites
 
-`AmaniGPT` is delivered as a `22 MB` self-contained binary executable. During preview, we will focus on Linux/WSL. In the
-future, we plan to provide native binaries for all major platforms, including a library version for use with mobile apps.
+`AmaniGPT` is delivered as a `22 MB` self-contained binary executable. It currently runs on Linux and Windows via WSL.
 
-We use and recommend `Debian 12` for all `AmaniGPT` demos, but you should be able to use a wide range of popular Linux
-distributions including Ubuntu, Alpine, Fedora, and RHEL.
-
-**AmaniGPT was built to reduce the cost of AI**. It can run on tiny `$5/month` cloud VMs with `1 CPU, 0.5 GB RAM, and 10
-GB SSD storage`. However, for better performance, we recommend VMs with at least `2 CPUs, 4 GB RAM, and 80 GB SSD
-storage` (which costs around `$20/month` on [Vultr](https://www.vultr.com/pricing/#cloud-compute)). `AmaniGPT` will use
-all the CPUs and RAM you throw at it, so if your budget allows, you can save a lot of time by using larger VMs.
+We use `Debian 12` but you can use other popular Linux distributions such as Ubuntu, Alpine, Fedora, and RHEL.
 
 > **TIP:** you do NOT need to know anything about programming or machine learning in order to use `AmaniGPT`. It helps
 if you do, but ultimately, you only need to be comfortable using the terminal on your computer.
@@ -39,10 +29,10 @@ sudo apt-get update && sudo apt-get install -y unzip
 mkdir -p ~/amanigpt && cd ~/amanigpt
 
 # Download the latest AmaniGPT binary from GitHub.
-wget https://github.com/AmaniGPT/Community/releases/download/v2026.06/amanigpt-linux-x64-v2026.06.zip
+wget https://github.com/AmaniGPT/Community/releases/download/v2026.12/amanigpt-linux-x64-v2026.12.zip
 
 # Unzip the downloaded file and delete it to save space.
-unzip amanigpt-linux-x64-v2026.06.zip && rm amanigpt-linux-x64-v2026.06.zip
+unzip amanigpt-linux-x64-v2026.12.zip && rm amanigpt-linux-x64-v2026.12.zip
 
 # Make the AmaniGPT binary executable.
 chmod +x amani
@@ -56,7 +46,7 @@ which amani
 # Navigate back to your home directory.
 cd ~
 
-# Run your first AmaniGPT command (should print something like "AmaniGPT Release Build v2026.06").
+# Run your first AmaniGPT command (should print something like "AmaniGPT Release Build v2026.12").
 amani version
 ```
 
