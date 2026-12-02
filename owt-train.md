@@ -14,8 +14,7 @@ pages that were shared on Reddit.
 
 We use `Debian 12` but you can use other popular Linux distributions such as Ubuntu, Alpine, Fedora, and RHEL.
 
-> **TIP:** you do NOT need to know anything about programming or machine learning in order to use `AmaniGPT`. It helps
-if you do, but ultimately, you only need to be comfortable using the terminal on your computer.
+> **TIP:** you do NOT need to know anything about programming or machine learning in order to use `AmaniGPT`. 
 
 # Installation
 
